@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>3 círculos</title>
+    <style>
+        .padre {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            border: 2px solid blue;
+        }
+
+        .circulo {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            border: 2px solid black;
+            border-radius: 50%;
+            background-color: transparent;
+        }
+
+        .c1 {
+            top: 50px;
+            left: 50px;
+        }
+
+        .c2 {
+            top: 50px;
+            left: 180px;
+        }
+
+        .c3 {
+            top: 140px;
+            left: 115px;
+        }
+    </style>
+</head>
+<body>
+    <div class="padre">
+        <div class="circulo c1"></div>
+        <div class="circulo c2"></div>
+        <div class="circulo c3"></div>
+    </div>
+</body>
+</html>

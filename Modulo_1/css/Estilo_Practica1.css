@@ -1,0 +1,15 @@
+.padre{
+position: relative;
+border: 3px solid rgb(228, 152, 202);
+width: 400px;
+height: 400px;
+background-color: rgb(119, 140, 233);
+}
+.hijo{
+position: absolute;
+border: 3px solid rgb(190, 87, 190);
+width: 200px;/*width ancho*/
+height: 100px;/*height alto*/
+top: 20px;/*Desplaza un elemento hacia abajo*/
+left: 20px;
+}

@@ -1,0 +1,42 @@
+.tablero {
+    position: relative;
+    width: 480px;
+    height: 480px;
+    padding: 0px;
+    border: 2px solid black;
+    background: white;
+}
+
+.blancas {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    padding: 0px;
+    border: 1px solid black;
+    background: white;
+}
+
+.negras {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    padding: 0px;
+    border: 1px solid black;
+    background: black;
+}
+.r1 { top: 0px; }
+.r2 { top: 60px; }
+.r3 { top: 120px; }
+.r4 { top: 180px; }
+.r5 { top: 240px; }
+.r6 { top: 300px; }
+.r7 { top: 360px; }
+.r8 { top: 420px; }
+.p1 { left: 0px; }
+.p2 { left: 60px; }
+.p3 { left: 120px; }
+.p4 { left: 180px; }
+.p5 { left: 240px; }
+.p6 { left: 300px; }
+.p7 { left: 360px; }
+.p8 { left: 420px; }

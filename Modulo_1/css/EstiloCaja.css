@@ -1,0 +1,14 @@
+.padre{
+  border: 3px solid rgb(146, 116, 160);
+  padding: 20px;
+  width: 400px;
+  height: 400px;
+}
+
+.hijo{
+  border: 2px dashed rgb(73, 61, 39);
+  width: 200px;
+  height: 200px;
+  padding: 20px;
+  margin: 10px;
+}

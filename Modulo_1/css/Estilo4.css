@@ -1,0 +1,8 @@
+#titulo{
+    color: #be99b6;
+    font-weight: bold;
+}
+.enlace:hover{
+    color: #dad19e;
+    text-decoration: underline;
+}

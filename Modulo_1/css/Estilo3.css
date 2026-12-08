@@ -1,0 +1,9 @@
+#titulo3 {
+    color: rgb(18, 18, 26);
+    font-size: 32px;
+}
+
+.destacado {
+    background-color: rgb(59, 247, 159);
+    padding: 8px;
+}
